@@ -1,5 +1,5 @@
-##Windows Ntttcp v5.33 is available now
-The Windows Ntttcp utility v5.33 has been released. This release includes a new option "**-ns**" which enables _"NTttcp does not establish these extra connections and instead generates load as soon as possible"._ 
+##Windows NTttcp v5.33 is available now
+The Windows NTttcp utility v5.33 has been released. This release includes a new option "**-ns**" which enables _"NTttcp does not establish these extra connections and instead generates load as soon as possible"._ 
 
 Please visit Windows NTttcp page here for more information: http://aka.ms/ntttcp
 
