@@ -28,7 +28,7 @@ Below is an example of how to run 64 concurrent TCP test connections between Win
 ##Test Notes
 ###The test warm-up and cool-down in Windows Ntttcp
 
-It looks like Windows NTttcp (version 5.33) will run the tool longer than the time specified by "-t" ("Runtime" option). This may be caused by Windows NTttcp sets a value to "Warn-up" (the "-wu" option) or "Cool-down" (the "-cd" option) by default.
+It looks like Windows NTttcp (version 5.33) will run the tool longer than the time specified by "-t" ("Runtime" option). This may be caused by Windows NTttcp sets a value to "warm-up" (the "-wu" option) or "cool-down" (the "-cd" option) by default.
 
 ##Known Issues
 ###The test timing issue. 
