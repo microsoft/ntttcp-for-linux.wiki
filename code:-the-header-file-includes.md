@@ -1,11 +1,13 @@
                   main.h
                      |
-    	     ------------------
-    	     |                |
-    	endpointsync.h        |
-    	    |                 |
+    	     -------------------
+             |                 |
+  throughputmanagement.h       |
+    	     |                 |
+    	endpointsync.h         |
+    	     |                 |
     	tcpstream.h        udpstream.h
-    	    |                 |     
+    	     |                 |     
         ------------------------------
         |                            |
       util.h                  multithreading.h
