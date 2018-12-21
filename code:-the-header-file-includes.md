@@ -13,9 +13,11 @@ parameter.h    throughputmanagement.h      |
     |             |                        |
     |-----------util.h              multithreading.h
                   |                        |
-               ntttcp.h                    |
-                  |                        |
-                  -----------------------  |
-                  |                     |  |
-               const.h                logger.h
+                  |-----------             |
+                  |          |             |
+             oscounter   ntttcp.h          |
+                  |          |             |
+           ------------------------------  |
+           |                            |  |
+         const.h                      logger.h
 ```
