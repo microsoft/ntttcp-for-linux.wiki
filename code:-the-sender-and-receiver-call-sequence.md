@@ -30,12 +30,13 @@ Take TCP call sequence as example:
     	|-----> if (!no_synch), then: create_sender_sync_socket(): 
     	|		|-> query_receiver_busy_state()
     	|		|-> negotiate_test_duration()
-    	|		|-> request_to_start()
     	|-----> pthread_create() to create test threads and each thread does:
     	|		|-> run_ntttcp_sender_tcp_stream():
     	|			|-> create socket and connect to TCP server
     	|			|-> wait_light_on()
     	|			|-> do test (call n_write()) while (is_light_turned_on())
+    	|-----> if (!no_synch), then: 
+    	|		|-> request_to_start()
     	|-----> turn_on_light()
     	|-----> run_test_timer()
     	|-----> wait_light_off()
