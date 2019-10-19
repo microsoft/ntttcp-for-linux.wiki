@@ -15,7 +15,7 @@ parameter.h    throughputmanagement.h      |
                   |                        |
                   |-----------             |
                   |          |             |
-             oscounter   ntttcp.h          |
+           oscounter.h   ntttcp.h          |
                   |          |             |
            ------------------------------  |
            |                            |  |
